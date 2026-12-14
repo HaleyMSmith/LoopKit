@@ -168,9 +168,9 @@ fileprivate enum FoodEmojiShortcut {
     }
     
     static let all: [FoodEmojiShortcut] = [
-        .fast(emoji: "🍭"),
-        .medium(emoji: "🌮"),
-        .slow(emoji: "🍕"),
+        .fast(emoji: "2️⃣"),
+        .medium(emoji: "4️⃣"),
+        .slow(emoji: "6️⃣"),
         .other
     ]
 }
