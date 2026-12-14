@@ -175,17 +175,17 @@ final class FoodEmojiDataSource: EmojiDataSource {
             EmojiSection(
                 title: LocalizedString("Fast", comment: "Section title for fast absorbing food"),
                 items: type(of: self).fast,
-                indexSymbol: " 🍭 "
+                indexSymbol: " 2️⃣ "
             ),
             EmojiSection(
                 title: LocalizedString("Medium", comment: "Section title for medium absorbing food"),
                 items: type(of: self).medium,
-                indexSymbol: "🌮"
+                indexSymbol: "4️⃣"
             ),
             EmojiSection(
                 title: LocalizedString("Slow", comment: "Section title for slow absorbing food"),
                 items: type(of: self).slow,
-                indexSymbol: "🍕"
+                indexSymbol: "6️⃣"
             ),
             EmojiSection(
                 title: LocalizedString("Other", comment: "Section title for no-carb food"),
